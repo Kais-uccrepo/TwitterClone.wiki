@@ -1,1 +1,1 @@
-Welcome to the TwitterClone wiki!
+Welcome to the InstantGramme wiki!

@@ -1,0 +1,1 @@
+InstantGramme is in no way affiliated with any other social media entity. If you have any legal advents to inquire about please contact our lawyers: noreply@gmail.com

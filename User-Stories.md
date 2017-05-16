@@ -8,3 +8,12 @@ As a person with many friends (many, you wouldn't even believe), I want a way to
 As a person who likes functionality, I want to search so that I can see things when I search.
 
 As an owner of the website, I want protection against SQL injections so that I don't get hacked.
+
+As a proprietor of many stocks worldwide, I want an about page so that I can gather info about the reliance of this website.
+
+As a dumb person, I want a help page so that I can have everything spelled out for me.
+
+As a narcissist, I want a profile page so that I can admire myself.
+
+As an appreciator of art, I want a good looking website so that I can feel good while perusing memorandums.
+

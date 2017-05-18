@@ -1,0 +1,5 @@
+What went well: Overall the project was technically a success. There were few bugs and roadblocks throughout the entire project (though there were a few). Management of the Github went well especially with the desktop client, and we were rarely or maybe even never behind our plans. We had enough time left over to be able to stylize our website and add some extra stuff. Work was getting done every class and on time.
+
+What didn't go well: We had a snag in the coding which was profile pictures. This took a whopping 3 classes of coding to implement, which one would think would leave us behind - but we caught up pretty easily. Other than that work got done on time and there wasn't much else to complain about.
+
+What we could work on for next time: Maybe we could allot our time better and not assume small things are going to  take multiple days to complete. The most essential and seemingly difficult elements (e.g. search, profile page) usually took sub 1 class to finish. So better allotment of time for next time could definitely help.
